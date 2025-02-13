@@ -1,2 +1,3 @@
 CRC Cards linked here:
-[CRC Card Project Part 2.pdf](https://github.com/cmput301-w25/project-theynotlikeus/blob/main/PDFs/CRC%20Card%20Project%20Part%202.pdf)
+
+<img width="4592" alt="CRC Card Project 2" src="https://github.com/user-attachments/assets/fd69293b-5e9d-485a-8a98-c0600e4c9b86" />
