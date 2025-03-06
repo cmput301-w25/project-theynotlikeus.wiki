@@ -1,5 +1,14 @@
 Welcome to the project-theynotlikeus wiki!
 
+**Project Part 2 Deliverables:**
+- [CRC Cards](https://github.com/cmput301-w25/project-theynotlikeus/wiki/CRC-Cards)
+- [UI Mockups](https://github.com/cmput301-w25/project-theynotlikeus/wiki/UI-Mockups)
+- [UI Mockups with Descriptions](https://github.com/cmput301-w25/project-theynotlikeus/wiki/UI-Mockups-with-Descriptions)
+- [UI Storyboards](https://github.com/cmput301-w25/project-theynotlikeus/wiki/UI-Storyboard)
+
+**Project Part 3 Deliverables:**
+- [Sprint Planning and Reviews](https://github.com/cmput301-w25/project-theynotlikeus/wiki/Sprint-Planning-and-Reviews)
+
 **Meeting 1 Notes**
 - Team mates introduced one another
 - TA is Nandan
