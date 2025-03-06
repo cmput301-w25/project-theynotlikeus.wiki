@@ -60,3 +60,14 @@ Welcome to the project-theynotlikeus wiki!
 - Nymur demonstrated what we have so far. So far it is good.
 - Focus on the testcases, assign each person using the issue board on github.
 
+**Meeting 5**
+- March 5, 2025
+- For the UML diagrams: the structure is good, but the relations are needed, add the relationships manually. 
+- Nymur explained the code structure to Nandan.
+- Should have controllers to add, delete, edit in the database. Focus on this in part 4.
+- Part 3 demo is next week and it looks good! More than 40% so it is good
+- He is not going to look at the contributions lol
+- Javadocs will be added, UML being fixed, etc.
+- Controllers will be based on how database is set up ex. one for the mood, one for the users, etc.
+- Need the testcases, CI (if you can, not necessary), UML diagrams.
+- For project part 4: can organize everything in folders, have controllers.
