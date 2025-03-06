@@ -38,3 +38,4 @@
 - Subaita and Kehan worked on checking for name and code consistency and also added comments.
 - Nour and Nymur wrote intent and unit test cases for UserLoginFrag, UserSignUpFrag and User.
 - Ercel and Abhi made the UML diagram
+- Subaita created intent tests for the Main Activity, Main Event Details, Personal Profile Details and unit tests for Mood and Personal Profile Details
