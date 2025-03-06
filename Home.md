@@ -26,3 +26,28 @@ Welcome to the project-theynotlikeus wiki!
 - As long as you are splitting up the work.
 - An example will be sent to us for how to do the user stories.
 - Mui.com can download xml files to basically create xml files > Material ui > components
+
+**Meeting 3**
+- February 12, 2025
+- In this meeting we went through the story board and mockups
+- For the administrative fragment - you can stick to the toggle
+- The log out function can be a wow factor - you can put the log out button on the edit profile fragment
+- Focus on the wow factor at the end
+- Export the figma file as a PDF to submit (you can screenshots too if its easier)
+- The story board is okay as long as it isn't too cluttered each deliverable should have a page inside the wiki
+- the figma looks good -we are getting 100!
+- Backlogs or user stories look good too.
+- When you start implementing, someone should make all the dummy classes.
+- Make all the classes and screens/ XML at the start
+- 2 people will create all the fragments and connect them together before working on each fragment
+
+**Meeting 4**
+- Main issue is in backlogs: some did not have descriptions
+- Feature you write more for, user stories are more general. So basically, write more detailed things for the features on the tickets.
+- CRC cards naming is off
+- Organize wiki side bar so everything is more clear.
+- Use the user stories and then use the features to write up the details.
+- For part 3, focus on: making the prototype, include the comments for each method/functions, and classes, and include test cases. UML diagram should be made. As long as you are done the 40% portion of the code, the prototype should be good.
+- Nymur demonstrated what we have so far. So far it is good.
+- Focus on the testcases, assign each person using the issue board on github.
+
