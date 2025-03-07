@@ -14,27 +14,23 @@
 
 **February 14-21**
 - Main focus was to start the xml files of all the priority user stories
-- Nour worked add mood activity
-- Ercel worked on mood details xml
-- Abhi worked on the edit delete xml
+- Nour worked on first portion of US 01.01.01, adding the mood activity and xml
+- Ercel worked on xml of US 01.04.01
+- Abhi worked on xml of US 01.05.01 and US 01.06.01
 - Kehan worked on deleting and editing the mood event
-- Nymur merged all of the working xml files
-- Subaita created a User class and modified the login and sign up mechanism
+- Nymur merged all of the working xml files and also worked on US 03.01.01
+- Subaita edited US 03.01.01 (created User class and modified the login mechanism).
 
 
 **February 21-28**
-- Nour created a Mood class, implemented it's use into the add mood event activity
-- Nymur connected the add mood activity to the database, also made minor changes to the add mood event xml
-- Kehan created mood event RecyclerView
-- Kehan tracked usernames
-- Abhi worked on creating filters for the home page
-- Abhi made sure mood event updates after it is edited.
-- Ercel, Kehan, Nymur, Abhi all worked to set up the MainActivity/ the app home page and connected to the database and the RecyclerView
-- Subaita connected the RecyclerView to the edit/delete mood activity and the mood details activity.
+- Abhi worked on US 04.02.01
+- Nour worked on US 01.02.01
+- Ercel, Kehan, Nymur, Abhi all worked on US 04.01.01 
+- Subaita worked on implementing US 01.05.01 and US 01.06.01
+- Ercel worked on US 04.03.01
 
 **March 1-7**
-- Nour created the emoticons to be used in the app
-- Kehan added said emoticons to the app
+- Nour worked on US 01.03.01
 - Subaita and Kehan worked on checking for name and code consistency and also added comments.
 - Nour and Nymur wrote intent and unit test cases for UserLoginFrag, UserSignUpFrag and User.
 - Ercel and Abhi made the UML diagram
