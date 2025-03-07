@@ -1,8 +1,0 @@
-- Main issue is in backlogs: some did not have descriptions
-- Feature you write more for, user stories are more general. So basically, write more detailed things for the features on the tickets.
-- CRC cards naming is off
-- Organize wiki side bar so everything is more clear.
-- Use the user stories and then use the features to write up the details.
-- For part 3, focus on: making the prototype, include the comments for each method/functions, and classes, and include test cases. UML diagram should be made. As long as you are done the 40% portion of the code, the prototype should be good.
-- Nymur demonstrated what we have so far. So far it is good.
-- Focus on the testcases, assign each person using the issue board on github.
