@@ -8,6 +8,7 @@ Welcome to the project-theynotlikeus wiki!
 
 **Project Part 3 Deliverables:**
 - [Sprint Planning and Reviews](https://github.com/cmput301-w25/project-theynotlikeus/wiki/Sprint-Planning-and-Reviews)
+- [UML](https://github.com/cmput301-w25/project-theynotlikeus/wiki/UML)
 
 **Meeting 1 Notes**
 - Team mates introduced one another
