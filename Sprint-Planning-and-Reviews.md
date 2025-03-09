@@ -37,3 +37,6 @@
 - Subaita created intent tests for the Main Activity, Main Event Details, Personal Profile Details and unit tests for Mood and Personal Profile Details
 - Kehan fixed CRC cards based on TAs feedback.
 - Nour fixed backlogs based on TAs feedback.
+- Abhi wrote testcases for AddMoodEventActivity
+- Kehan wrote testcases for DeleteEditMoodFrag and EditDeleteMoodActivity
+- Ercel wrote testcases for HomeMyMoodsFilterFrag and homeMyMoodsFrag
