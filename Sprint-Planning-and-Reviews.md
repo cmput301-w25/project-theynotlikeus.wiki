@@ -38,5 +38,5 @@
 - Kehan fixed CRC cards based on TAs feedback.
 - Nour fixed backlogs based on TAs feedback.
 - Abhi wrote testcases for AddMoodEventActivity
-- Kehan wrote testcases for DeleteEditMoodFrag and EditDeleteMoodActivity
+- Abhi, Ercel, Nymur, Subaita wrote testcases for DeleteEditMoodFrag and EditDeleteMoodActivity
 - Ercel wrote testcases for HomeMyMoodsFilterFrag and homeMyMoodsFrag
