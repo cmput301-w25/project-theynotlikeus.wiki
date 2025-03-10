@@ -1,5 +1,13 @@
 Welcome to the project-theynotlikeus wiki!
 
+**Members:**
+- Subaita Mamun (CCID: Subaita1, Username: SubaitaM)
+- Nour Chouman (CCID: chouman, Username: nchouman)
+- Kehan Chen (CCID: kehan, Username:KarlFranzman)
+- Ercel Angeles (CCID: erceljoh, Username: ercelangeles)
+- Nymur Rahman Nyar (CCID: nyar, Username: nymur-rahman-nyar)
+- Abhi Patel (CCID: abhi, Username: ap001AP)
+
 **Project Part 2 Deliverables:**
 - [CRC Cards](https://github.com/cmput301-w25/project-theynotlikeus/wiki/CRC-Cards)
 - [UI Mockups](https://github.com/cmput301-w25/project-theynotlikeus/wiki/UI-Mockups)
