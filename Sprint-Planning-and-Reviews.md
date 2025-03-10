@@ -38,5 +38,6 @@
 - Kehan fixed CRC cards based on TAs feedback.
 - Nour fixed backlogs based on TAs feedback.
 - Abhi wrote testcases for AddMoodEventActivity
-- Abhi, Ercel, Nymur, Subaita wrote testcases for DeleteEditMoodFrag and EditDeleteMoodActivity
-- Ercel wrote testcases for HomeMyMoodsFilterFrag and homeMyMoodsFrag
+- Abhi, Nymur, Subaita wrote testcases for DeleteEditMoodFrag, EditDeleteMoodActivity, HomeMyMoodsFilterFrag and homeMyMoodsFrag
+- Ercel and Nour wrote javadocs comments for any filed with them missing and generated the javadocs. Posted to the repository.
+-- End of Project Part 3 --
