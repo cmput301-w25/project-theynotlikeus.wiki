@@ -80,3 +80,8 @@ Welcome to the project-theynotlikeus wiki!
 - Controllers will be based on how database is set up ex. one for the mood, one for the users, etc.
 - Need the testcases, CI (if you can, not necessary), UML diagrams.
 - For project part 4: can organize everything in folders, have controllers.
+
+**Meeting 6**
+- All members were present.
+- Nour and Nymur did the demo to Nandan.
+- Advice: use glide for photos, permissions, MVC
