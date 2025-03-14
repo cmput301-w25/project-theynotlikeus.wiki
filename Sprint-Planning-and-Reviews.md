@@ -41,3 +41,7 @@
 - Abhi, Nymur, Subaita wrote testcases for DeleteEditMoodFrag, EditDeleteMoodActivity, HomeMyMoodsFilterFrag and homeMyMoodsFrag
 - Ercel and Nour wrote javadocs comments for any filed with them missing and generated the javadocs. Posted to the repository.
 -- End of Project Part 3 --
+
+~Beginning of Part 4~
+**March 7-14**
+- Nour, Subaita, Nymur, Ercel, Abhi all worked to make the code run on MVC
