@@ -44,5 +44,11 @@
 _End of Project Part 3_
 
 _Beginning of Part 4_
+
 **March 7-14**
 - Nour, Subaita, Nymur, Ercel, Abhi all worked to make the code run on MVC
+
+**March 14-21**
+- Nymur, Ercel, Abhi finished US 07.01.01
+- Nour and Subaita finished US 01.07.01, [UPDATED] US 01.01.01, [UPDATED] US 02.01.01, and US 06.01.01
+- Kehan worked on US 02.03.01
