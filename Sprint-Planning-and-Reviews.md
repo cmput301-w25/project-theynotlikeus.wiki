@@ -52,3 +52,6 @@ _Beginning of Part 4_
 - Nymur, Ercel, Abhi finished US 07.01.01
 - Nour and Subaita finished US 01.07.01, [UPDATED] US 01.01.01, [UPDATED] US 02.01.01, and US 06.01.01
 - Kehan worked on US 02.03.01
+- Subaita and Nour will do [UPDATED] US 05.01.01, [UPDATED] US 05.02.01, [NEW] US 05.02.02
+- Nymur, Ercel, Abhi will do [UPDATED] US 05.03.01, US 05.04.01, US 05.05.01, US 05.06.01
+- Kehan will be updating the app with accordance to the new updates made before.
