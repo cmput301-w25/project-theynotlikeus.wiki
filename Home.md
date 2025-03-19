@@ -85,3 +85,12 @@ Welcome to the project-theynotlikeus wiki!
 - All members were present.
 - Nour and Nymur did the demo to Nandan.
 - Advice: use glide for photos, permissions, MVC
+
+**Meeting 7**
+- All members present.
+- Nymur updated Nandan on everything we have done so far.
+- The 300 minutes is based on processing time.
+- Nandan checked our database.
+- Google Maps API is the most useful to do the geolocations.
+- Work on database first, then continue to work on app
+- No need to have main_clone, we can just work on the main.
