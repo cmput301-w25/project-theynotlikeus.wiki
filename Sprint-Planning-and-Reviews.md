@@ -52,6 +52,13 @@ _Beginning of Part 4_
 - Nymur, Ercel, Abhi finished US 07.01.01
 - Nour and Subaita finished US 01.07.01, [UPDATED] US 01.01.01, [UPDATED] US 02.01.01, and US 06.01.01
 - Kehan worked on US 02.03.01
-- Subaita and Nour will do [UPDATED] US 05.01.01, [UPDATED] US 05.02.01, [NEW] US 05.02.02
+- Subaita and Nour will do [UPDATED] US 05.01.01, [UPDATED] US 05.02.01, [NEW] US 05.02.02, [NEW] US 03.02.01, [NEW] US 03.03.01
 - Nymur, Ercel, Abhi will do [UPDATED] US 05.03.01, US 05.04.01, US 05.05.01, US 05.06.01
+- Ercel did [NEW] US 05.07.01, [NEW] US 05.07.02
 - Kehan will be updating the app with accordance to the new updates made before.
+
+**March 21-28**
+- Abhi is doing US 06.02.01, US 06.03.01, [UPDATED] US 06.04.01
+- Test cases will be done. (team)
+- UML will be updated (team)
+- JavaDocs updated (team)
