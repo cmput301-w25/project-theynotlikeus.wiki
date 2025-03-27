@@ -94,3 +94,10 @@ Welcome to the project-theynotlikeus wiki!
 - Google Maps API is the most useful to do the geolocations.
 - Work on database first, then continue to work on app
 - No need to have main_clone, we can just work on the main.
+
+**Meeting 8**
+- Nymur updates Nandan on the fixes to the app so far. (photo, offline, photo limit, material ui, etc.)
+- Wow factor: notify user for user and admin upon post
+- Improve colour scheme to be more readable, and edit colour in general :).....
+- Test cases: split up complex test cases into several files rather than just one.
+- Include CI
