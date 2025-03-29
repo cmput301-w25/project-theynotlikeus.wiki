@@ -1,5 +1,1 @@
-
-
-
-
-![UI Mockups V2](https://github.com/user-attachments/assets/3c92dd72-e609-4c14-bedc-bdd298a1224f)
+![UI Mockups Final](https://github.com/user-attachments/assets/09cfa89c-b65a-441f-80ca-32380be50ed2)
