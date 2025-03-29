@@ -1,3 +1,2 @@
 UI Mockups with descriptions here:
-
-![Storyboard Screen Descriptions V2](https://github.com/user-attachments/assets/f5119225-e78e-4e85-9bff-977550a0d049)
+![Storyboard Screen Descriptions Final](https://github.com/user-attachments/assets/e3d2aaa9-732d-4f0e-aa91-fecb735f31d2)
