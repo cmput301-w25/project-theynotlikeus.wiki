@@ -1,1 +1,1 @@
-![UI Mockups Descriptions Final](https://github.com/user-attachments/assets/20691425-81a0-4315-85ea-9097bbde11c8)
+![UI Mockups Descriptions Final](https://github.com/user-attachments/assets/2e569554-3dea-4a4f-890e-c59c27eb979c)
