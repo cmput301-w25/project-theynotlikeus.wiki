@@ -18,6 +18,14 @@ Welcome to the project-theynotlikeus wiki!
 - [Sprint Planning and Reviews](https://github.com/cmput301-w25/project-theynotlikeus/wiki/Sprint-Planning-and-Reviews)
 - [UML](https://github.com/cmput301-w25/project-theynotlikeus/wiki/UML)
 
+**Project Part 4 Deliverables**
+- [Sprint Planning and Reviews](https://github.com/cmput301-w25/project-theynotlikeus/wiki/Sprint-Planning-and-Reviews)
+- [UML](https://github.com/cmput301-w25/project-theynotlikeus/wiki/UML)
+- [CRC Cards](https://github.com/cmput301-w25/project-theynotlikeus/wiki/CRC-Cards)
+- [UI Mockups](https://github.com/cmput301-w25/project-theynotlikeus/wiki/UI-Mockups)
+- [UI Mockups with Descriptions](https://github.com/cmput301-w25/project-theynotlikeus/wiki/UI-Mockups-with-Descriptions)
+- [UI Storyboards](https://github.com/cmput301-w25/project-theynotlikeus/wiki/UI-Storyboard)
+
 **Meeting 1 Notes**
 - Team mates introduced one another
 - TA is Nandan
